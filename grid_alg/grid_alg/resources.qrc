@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/grid_alg" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
